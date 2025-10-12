@@ -2,6 +2,7 @@
 import Button from "./Button"
 
 function Header(){
+    
     return(
         <div className="flex justify-between">
             <h2 className="font-bold" >Varshini</h2>
@@ -14,6 +15,9 @@ function Header(){
             <div className="flex gap-3" >
                 <Button  content="login"/>
                 <Button content="Signup"/>
+            </div>
+            <div>
+
             </div>
         </div>
     )

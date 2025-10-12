@@ -1,0 +1,55 @@
+
+
+.intro{
+    
+    margin: 80px 150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.intro h2{
+    font-size: 60px;
+    margin: 10px 0;
+    color: rgb(58, 8, 175);
+}
+h3{
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+p{
+    font-size: 20px;
+    margin: 0;
+}
+
+.myintro{
+    width: 800px;
+}
+
+.myintro .resume{
+    background-color:  rgb(58, 8, 175);
+    color: white;
+    margin: 20px 0;
+    width: 150px;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bolder;
+    border-radius: 40px;
+    border: none;
+}
+
+.img{
+    width: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile{
+    height: 600px;
+    width: 600px;
+    background-color:  rgb(58, 8, 175);
+    border-radius: 50%;
+}
+
