@@ -2,10 +2,11 @@
 
 .intro{
     
-    margin: 80px 150px;
+    margin: 210px 300px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    /* padding: 150px 0; */
 }
 
 .intro h2{
@@ -39,17 +40,19 @@ p{
     border: none;
 }
 
-.img{
-    width: 600px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.intro .img{
+    
+    background-color: rgb(179, 157, 128);
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
 }
 
-.profile{
-    height: 600px;
-    width: 600px;
-    background-color:  rgb(58, 8, 175);
+.intro img{
+    background-color: rgb(179, 157, 128);
+    height: 100%;
+    width: 100%;
     border-radius: 50%;
+    object-fit: contain;
 }
 

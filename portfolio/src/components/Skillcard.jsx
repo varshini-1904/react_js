@@ -1,11 +1,14 @@
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faReact, faJs, faJava } from '@fortawesome/free-brands-svg-icons';
 
 
-function Skilcard(){
+function Skillcard(props){
     return(
         <div className="skillCard">
-            <img src="" alt="" />
+            <img src={props.img} alt="" />
+            <p className='name'>{props.name}</p>
         </div>
     )
 }
 
-export default Skilcard
+export default Skillcard

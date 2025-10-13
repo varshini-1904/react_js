@@ -13,9 +13,7 @@ function Intro(){
           
       </div>
       <div className="img">
-        <div className='profile'>
-          
-        </div>
+          <img src="/src/assets/profileimg3.png" alt="img" />
       </div>
    </div>
   )
